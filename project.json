@@ -1,0 +1,27 @@
+{
+  "overview": "D64 Release Engine V2 is a real-time Binance USDT perpetuals ranking engine built on a strict canonical data pipeline. It surfaces a stable Top 5 release candidate board, full UIAK scoring breakdowns, and honest 8-section diagnostics — with no simulated data anywhere.",
+  "features": [
+    "Live Binance Futures polling (15m/5m/1m) with fetch recovery and stale detection",
+    "Canonical symbol snapshot model as single source of truth for all panels",
+    "UIAK scoring engine with 10-component breakdown and 4 penalties",
+    "17-state release lifecycle state machine",
+    "Top 5 stabilized board with membership hysteresis and deterministic tie-breaking",
+    "Board tab: Macro Core context + Release TOP + Pressure Candidates",
+    "Radar tab: real semantic event stream",
+    "Entry tab: EntryCoefficient + full UIAK breakdown + canonical state + blocker truth",
+    "Diagnostics tab: all 8 sections (Hot Path Trace, Tier Runtime, Eligibility, Freshness, Event Truth, Ranking Truth, Fetch Health, Error Log)",
+    "Two update regimes: selected-symbol fast path + board completed-cycle mode"
+  ],
+  "category": "finance",
+  "tags": [
+    "trading",
+    "binance",
+    "crypto",
+    "release-engine",
+    "ranking",
+    "diagnostics",
+    "uiak",
+    "real-time"
+  ],
+  "last_updated": "2026-04-08T10:56:38.410Z"
+}
